@@ -1,0 +1,13 @@
+/ Step 1: Define the function with parameters
+function multiplyNumbers(num1, num2) {
+    // Step 2: Perform the multiplication and return the result
+    return num1 * num2;
+}
+
+// Step 3: Call the function with arguments
+let result1 = multiplyNumbers(5, 3);
+let result2 = multiplyNumbers(8, 6);
+
+// Step 4: Output the results
+console.log("5 * 3 =", result1); // Outputs: 15
+console.log("8 * 6 =", result2); // Outputs: 48
